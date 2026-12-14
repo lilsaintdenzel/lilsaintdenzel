@@ -60,6 +60,7 @@
 ![Erlang/OTP](https://img.shields.io/badge/ERLANG%2FOTP-A90533?style=flat-square&logo=erlang&logoColor=white)
 ![Phoenix](https://img.shields.io/badge/PHOENIX-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logoColor=white)
 ![Ash Framework](https://img.shields.io/badge/ASH%20FRAMEWORK-694A97?style=flat-square&logoColor=white)
 ![Ecto](https://img.shields.io/badge/ECTO-6E4A7E?style=flat-square&logoColor=white)
@@ -95,7 +96,6 @@
 
 **𝖢𝗎𝗋𝗋𝖾𝗇𝗍𝗅𝗒 𝖤𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀**
 
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LANGGRAPH-285A50?style=flat-square&logo=langgraph&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/HUGGING%20FACE-AA8210?style=flat-square&logo=huggingface&logoColor=white)
@@ -104,10 +104,7 @@
 ![WebGPU](https://img.shields.io/badge/WEBGPU-555555?style=flat-square&logoColor=white)
 ![WebXR](https://img.shields.io/badge/WEBXR-444444?style=flat-square&logoColor=white)
 ![Blender](https://img.shields.io/badge/BLENDER-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/BURP%20SUITE-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-555555?style=flat-square&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ---
 
