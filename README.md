@@ -67,6 +67,7 @@
 **𝖥𝗋𝗈𝗇𝗍𝖾𝗇𝖽 & 𝖨𝗇𝗍𝖾𝗋𝖿𝖺𝖼𝖾𝗌**
 
 ![Svelte](https://img.shields.io/badge/SVELTE-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GRAPHQL-E10098?style=flat-square&logo=graphql&logoColor=white)
@@ -90,6 +91,7 @@
 
 ![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=flat-square&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WEBGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![Three.js](https://img.shields.io/badge/THREE.JS-222222?style=flat-square&logo=threedotjs&logoColor=white)
 
 **𝖢𝗎𝗋𝗋𝖾𝗇𝗍𝗅𝗒 𝖤𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀**
 
@@ -99,7 +101,6 @@
 ![Hugging Face](https://img.shields.io/badge/HUGGING%20FACE-AA8210?style=flat-square&logo=huggingface&logoColor=white)
 ![Flutter](https://img.shields.io/badge/FLUTTER-027DFD?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/DART-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Three.js](https://img.shields.io/badge/THREE.JS-222222?style=flat-square&logo=threedotjs&logoColor=white)
 ![WebGPU](https://img.shields.io/badge/WEBGPU-555555?style=flat-square&logoColor=white)
 ![WebXR](https://img.shields.io/badge/WEBXR-444444?style=flat-square&logoColor=white)
 ![Blender](https://img.shields.io/badge/BLENDER-E87D0D?style=flat-square&logo=blender&logoColor=white)
