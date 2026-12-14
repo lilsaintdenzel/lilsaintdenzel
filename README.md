@@ -79,6 +79,7 @@
 ![Linux](https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white)
 ![LXC](https://img.shields.io/badge/LXC-333333?style=flat-square&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Apache](https://img.shields.io/badge/APACHE-D22128?style=flat-square&logo=apache&logoColor=white)
 
 **𝖭𝖾𝗍𝗐𝗈𝗋𝗄𝗂𝗇𝗀 & 𝖱𝖾𝖺𝗅-𝗍𝗂𝗆𝖾 𝖲𝗒𝗌𝗍𝖾𝗆𝗌**
@@ -104,7 +105,6 @@
 ![WebGPU](https://img.shields.io/badge/WEBGPU-555555?style=flat-square&logoColor=white)
 ![WebXR](https://img.shields.io/badge/WEBXR-444444?style=flat-square&logoColor=white)
 ![Blender](https://img.shields.io/badge/BLENDER-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
