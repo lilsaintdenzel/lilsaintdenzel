@@ -54,15 +54,59 @@
 
 ## [𝟢𝟦] 𝗍𝖾𝖼𝗁𝗇𝗈𝗅𝗈𝗀𝗂𝖾𝗌
 
+**𝖫𝖺𝗇𝗀𝗎𝖺𝗀𝖾𝗌 & 𝖡𝖺𝖼𝗄𝖾𝗇𝖽**
+
 ![Elixir](https://img.shields.io/badge/ELIXIR-4B275F?style=flat-square&logo=elixir&logoColor=white)
+![Erlang/OTP](https://img.shields.io/badge/ERLANG%2FOTP-A90533?style=flat-square&logo=erlang&logoColor=white)
 ![Phoenix](https://img.shields.io/badge/PHOENIX-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logoColor=white)
+![Ash Framework](https://img.shields.io/badge/ASH%20FRAMEWORK-694A97?style=flat-square&logoColor=white)
+![Ecto](https://img.shields.io/badge/ECTO-6E4A7E?style=flat-square&logoColor=white)
+
+**𝖥𝗋𝗈𝗇𝗍𝖾𝗇𝖽 & 𝖨𝗇𝗍𝖾𝗋𝖿𝖺𝖼𝖾𝗌**
+
 ![Svelte](https://img.shields.io/badge/SVELTE-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![WebGL](https://img.shields.io/badge/WEBGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GRAPHQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+**𝖣𝖺𝗍𝖺 & 𝖨𝗇𝖿𝗋𝖺𝗌𝗍𝗋𝗎𝖼𝗍𝗎𝗋𝖾**
+
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Linux](https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GRAPHQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![LXC](https://img.shields.io/badge/LXC-333333?style=flat-square&logoColor=white)
+![Apache](https://img.shields.io/badge/APACHE-D22128?style=flat-square&logo=apache&logoColor=white)
+
+**𝖭𝖾𝗍𝗐𝗈𝗋𝗄𝗂𝗇𝗀 & 𝖱𝖾𝖺𝗅-𝗍𝗂𝗆𝖾 𝖲𝗒𝗌𝗍𝖾𝗆𝗌**
+
+![WebRTC](https://img.shields.io/badge/WEBRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WEBSOCKET-555555?style=flat-square&logoColor=white)
+![SIP](https://img.shields.io/badge/SIP-475569?style=flat-square&logoColor=white)
+![OpenVPN](https://img.shields.io/badge/OPENVPN-EA7E20?style=flat-square&logo=openvpn&logoColor=white)
+
+**𝖢𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝖳𝖾𝖼𝗁𝗇𝗈𝗅𝗈𝗀𝗒**
+
+![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=flat-square&logoColor=white)
+![WebGL](https://img.shields.io/badge/WEBGL-990000?style=flat-square&logo=webgl&logoColor=white)
+
+**𝖢𝗎𝗋𝗋𝖾𝗇𝗍𝗅𝗒 𝖤𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀**
+
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LANGGRAPH-285A50?style=flat-square&logo=langgraph&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HUGGING%20FACE-AA8210?style=flat-square&logo=huggingface&logoColor=white)
+![Flutter](https://img.shields.io/badge/FLUTTER-027DFD?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/DART-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Three.js](https://img.shields.io/badge/THREE.JS-222222?style=flat-square&logo=threedotjs&logoColor=white)
+![WebGPU](https://img.shields.io/badge/WEBGPU-555555?style=flat-square&logoColor=white)
+![WebXR](https://img.shields.io/badge/WEBXR-444444?style=flat-square&logoColor=white)
+![Blender](https://img.shields.io/badge/BLENDER-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/BURP%20SUITE-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-555555?style=flat-square&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ---
 
