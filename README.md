@@ -21,12 +21,12 @@
 
 - <a href="https://pantasynergy.com" target="_blank" rel="noopener noreferrer"><img src="./badges/pantasynergy.svg" alt="~/pantasynergy"></a> - 𝖢𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝗍𝖾𝖼𝗁𝗇𝗈𝗅𝗈𝗀𝗒 𝗌𝗍𝗎𝖽𝗂𝗈 𝖾𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀 𝖼𝗈𝖽𝖾, 𝗌𝗈𝗎𝗇𝖽 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
 - <a href="https://preachcode.com" target="_blank" rel="noopener noreferrer"><img src="./badges/preachcode.svg" alt="~/preachcode"></a> - 𝖳𝗁𝖾 𝖦𝗈𝗌𝗉𝖾𝗅 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝖲𝖼𝗋𝗂𝗉𝗍𝗎𝗋𝖾 & 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝗍𝖾𝖼𝗁.
-- <a href="https://sacred-syntax.com" target="_blank" rel="noopener noreferrer"><img src="./badges/sacred-syntax.svg" alt="~/sacred-syntax"></a> - 𝖳𝗁𝖾 𝗉𝗈𝖾𝗍𝗂𝖼 𝖾𝗑𝗉𝗋𝖾𝗌𝗌𝗂𝗈𝗇 𝗈𝖿 𝖻𝗂𝖻𝗅𝗂𝖼𝖺𝗅 𝗍𝗋𝗎𝗍𝗁 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝗆𝖾𝗍𝖺𝗉𝗁𝗈𝗋 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
+  - `├──` <a href="https://sayingsofjesus.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Fsayingsofjesus-B22222?style=flat-square" alt="~/sayingsofjesus"></a> - 𝖳𝗁𝖾 𝗐𝗈𝗋𝖽𝗌 𝗈𝖿 𝖩𝖾𝗌𝗎𝗌 𝖢𝗁𝗋𝗂𝗌𝗍.
+  - `├──` <a href="https://echadxr.com" target="_blank" rel="noopener noreferrer"><img src="./badges/echadxr.svg" alt="~/echadxr"></a> - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
+  - `└──` <a href="https://sacred-syntax.com" target="_blank" rel="noopener noreferrer"><img src="./badges/sacred-syntax.svg" alt="~/sacred-syntax"></a> - 𝖳𝗁𝖾 𝗉𝗈𝖾𝗍𝗂𝖼 𝖾𝗑𝗉𝗋𝖾𝗌𝗌𝗂𝗈𝗇 𝗈𝖿 𝖻𝗂𝖻𝗅𝗂𝖼𝖺𝗅 𝗍𝗋𝗎𝗍𝗁 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝗆𝖾𝗍𝖺𝗉𝗁𝗈𝗋 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
 - <a href="https://algosechel.com" target="_blank" rel="noopener noreferrer"><img src="./badges/algosechel.svg" alt="~/algosechel"></a> - 𝖠𝗅𝗀𝗈𝗋𝗂𝗍𝗁𝗆 & 𝖲𝗒𝗌𝗍𝖾𝗆 𝖳𝗁𝗂𝗇𝗄𝗂𝗇𝗀.
-- <a href="https://echadxr.com" target="_blank" rel="noopener noreferrer"><img src="./badges/echadxr.svg" alt="~/echadxr"></a> - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
 - <a href="https://katallarts.com" target="_blank" rel="noopener noreferrer"><img src="./badges/katallage.svg" alt="~/katallage"></a> - 𝖠𝗋𝗍 𝗉𝗈𝗋𝗍𝖿𝗈𝗅𝗂𝗈 & 𝖼𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝖽𝗂𝗋𝖾𝖼𝗍𝗂𝗈𝗇.
 - <a href="https://eight28.store/en-gbp" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Feight28.store-C2A878?style=flat-square" alt="~/eight28.store"></a> - 𝖶𝖾𝖺𝗋𝖺𝖻𝗅𝖾 𝖥𝖺𝗂𝗍𝗁.
-- <a href="https://sayingsofjesus.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Fsayingsofjesus-B22222?style=flat-square" alt="~/sayingsofjesus"></a> - 𝖳𝗁𝖾 𝗐𝗈𝗋𝖽𝗌 𝗈𝖿 𝖩𝖾𝗌𝗎𝗌 𝖢𝗁𝗋𝗂𝗌𝗍.
 - **𝖥𝗅𝗎𝗍𝗍𝖾𝗋 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾** - 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾 𝖺𝗇𝖽 𝗌𝗈𝖿𝗍𝗐𝖺𝗋𝖾 𝖾𝗇𝗀𝗂𝗇𝖾𝖾𝗋𝗂𝗇𝗀.
 
 ---
