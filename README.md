@@ -25,6 +25,7 @@
 - <a href="https://algosechel.com" target="_blank" rel="noopener noreferrer"><img src="./badges/algosechel.svg" alt="~/algosechel"></a> - 𝖠𝗅𝗀𝗈𝗋𝗂𝗍𝗁𝗆 & 𝖲𝗒𝗌𝗍𝖾𝗆 𝖳𝗁𝗂𝗇𝗄𝗂𝗇𝗀.
 - <a href="https://echadxr.com" target="_blank" rel="noopener noreferrer"><img src="./badges/echadxr.svg" alt="~/echadxr"></a> - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
 - <a href="https://katallarts.com" target="_blank" rel="noopener noreferrer"><img src="./badges/katallage.svg" alt="~/katallage"></a> - 𝖠𝗋𝗍 𝗉𝗈𝗋𝗍𝖿𝗈𝗅𝗂𝗈 & 𝖼𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝖽𝗂𝗋𝖾𝖼𝗍𝗂𝗈𝗇.
+- <a href="https://eight28.store/en-gbp" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Feight28.store-C2A878?style=flat-square" alt="~/eight28.store"></a> - 𝖶𝖾𝖺𝗋𝖺𝖻𝗅𝖾 𝖥𝖺𝗂𝗍𝗁.
 - **𝖥𝗅𝗎𝗍𝗍𝖾𝗋 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾** - 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾 𝖺𝗇𝖽 𝗌𝗈𝖿𝗍𝗐𝖺𝗋𝖾 𝖾𝗇𝗀𝗂𝗇𝖾𝖾𝗋𝗂𝗇𝗀.
 
 ---
