@@ -19,11 +19,11 @@
 
 ## [𝟢𝟣] 𝖼𝗎𝗋𝗋𝖾𝗇𝗍𝗅𝗒 𝖻𝗎𝗂𝗅𝖽𝗂𝗇𝗀
 
-- **<a href="https://pantasynergy.com" target="_blank" rel="noopener noreferrer">𝖯𝖺𝗇𝗍𝖺𝖲𝗒𝗇𝖾𝗋𝗀𝗒</a>** - 𝖢𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝗍𝖾𝖼𝗁𝗇𝗈𝗅𝗈𝗀𝗒 𝗌𝗍𝗎𝖽𝗂𝗈 𝖾𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀 𝖼𝗈𝖽𝖾, 𝗌𝗈𝗎𝗇𝖽 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
-- **<a href="https://preachcode.com" target="_blank" rel="noopener noreferrer">𝖯𝗋𝖾𝖺𝖼𝗁𝖢𝗈𝖽𝖾</a>** - 𝖳𝗁𝖾 𝖦𝗈𝗌𝗉𝖾𝗅 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝖲𝖼𝗋𝗂𝗉𝗍𝗎𝗋𝖾 & 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝗍𝖾𝖼𝗁.
-- **<a href="https://sacred-syntax.com" target="_blank" rel="noopener noreferrer">𝖲𝖺𝖼𝗋𝖾𝖽 𝖲𝗒𝗇𝗍𝖺𝗑</a>** - 𝖳𝗁𝖾 𝗉𝗈𝖾𝗍𝗂𝖼 𝖾𝗑𝗉𝗋𝖾𝗌𝗌𝗂𝗈𝗇 𝗈𝖿 𝖻𝗂𝖻𝗅𝗂𝖼𝖺𝗅 𝗍𝗋𝗎𝗍𝗁 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝗆𝖾𝗍𝖺𝗉𝗁𝗈𝗋 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
-- **<a href="https://algosechel.com" target="_blank" rel="noopener noreferrer">𝖠𝗅𝗀𝗈𝗌𝖾𝖼𝗁𝖾𝗅</a>** - 𝖠𝗅𝗀𝗈𝗋𝗂𝗍𝗁𝗆 & 𝖲𝗒𝗌𝗍𝖾𝗆 𝖳𝗁𝗂𝗇𝗄𝗂𝗇𝗀.
-- **<a href="https://echadxr.com" target="_blank" rel="noopener noreferrer">𝖤𝖼𝗁𝖺𝖽𝖷𝖱</a>** - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
+- `~/` **<a href="https://pantasynergy.com" target="_blank" rel="noopener noreferrer">pantasynergy</a>** - 𝖢𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝗍𝖾𝖼𝗁𝗇𝗈𝗅𝗈𝗀𝗒 𝗌𝗍𝗎𝖽𝗂𝗈 𝖾𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀 𝖼𝗈𝖽𝖾, 𝗌𝗈𝗎𝗇𝖽 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
+- `~/` **<a href="https://preachcode.com" target="_blank" rel="noopener noreferrer">preachcode</a>** - 𝖳𝗁𝖾 𝖦𝗈𝗌𝗉𝖾𝗅 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝖲𝖼𝗋𝗂𝗉𝗍𝗎𝗋𝖾 & 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝗍𝖾𝖼𝗁.
+- `~/` **<a href="https://sacred-syntax.com" target="_blank" rel="noopener noreferrer">sacred-syntax</a>** - 𝖳𝗁𝖾 𝗉𝗈𝖾𝗍𝗂𝖼 𝖾𝗑𝗉𝗋𝖾𝗌𝗌𝗂𝗈𝗇 𝗈𝖿 𝖻𝗂𝖻𝗅𝗂𝖼𝖺𝗅 𝗍𝗋𝗎𝗍𝗁 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝗆𝖾𝗍𝖺𝗉𝗁𝗈𝗋 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
+- `~/` **<a href="https://algosechel.com" target="_blank" rel="noopener noreferrer">algosechel</a>** - 𝖠𝗅𝗀𝗈𝗋𝗂𝗍𝗁𝗆 & 𝖲𝗒𝗌𝗍𝖾𝗆 𝖳𝗁𝗂𝗇𝗄𝗂𝗇𝗀.
+- `~/` **<a href="https://echadxr.com" target="_blank" rel="noopener noreferrer">echadxr</a>** - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
 - **𝖥𝗅𝗎𝗍𝗍𝖾𝗋 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾** - 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾 𝖺𝗇𝖽 𝗌𝗈𝖿𝗍𝗐𝖺𝗋𝖾 𝖾𝗇𝗀𝗂𝗇𝖾𝖾𝗋𝗂𝗇𝗀.
 
 ---
