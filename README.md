@@ -24,6 +24,7 @@
 - `~/` **<a href="https://sacred-syntax.com" target="_blank" rel="noopener noreferrer">sacred-syntax</a>** - 𝖳𝗁𝖾 𝗉𝗈𝖾𝗍𝗂𝖼 𝖾𝗑𝗉𝗋𝖾𝗌𝗌𝗂𝗈𝗇 𝗈𝖿 𝖻𝗂𝖻𝗅𝗂𝖼𝖺𝗅 𝗍𝗋𝗎𝗍𝗁 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝗆𝖾𝗍𝖺𝗉𝗁𝗈𝗋 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
 - `~/` **<a href="https://algosechel.com" target="_blank" rel="noopener noreferrer">algosechel</a>** - 𝖠𝗅𝗀𝗈𝗋𝗂𝗍𝗁𝗆 & 𝖲𝗒𝗌𝗍𝖾𝗆 𝖳𝗁𝗂𝗇𝗄𝗂𝗇𝗀.
 - `~/` **<a href="https://echadxr.com" target="_blank" rel="noopener noreferrer">echadxr</a>** - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
+- `~/` **<a href="https://katallagearts.netlify.app/" target="_blank" rel="noopener noreferrer">katallage</a>** - 𝖠𝗋𝗍 𝗉𝗈𝗋𝗍𝖿𝗈𝗅𝗂𝗈 & 𝖼𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝖽𝗂𝗋𝖾𝖼𝗍𝗂𝗈𝗇.
 - **𝖥𝗅𝗎𝗍𝗍𝖾𝗋 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾** - 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾 𝖺𝗇𝖽 𝗌𝗈𝖿𝗍𝗐𝖺𝗋𝖾 𝖾𝗇𝗀𝗂𝗇𝖾𝖾𝗋𝗂𝗇𝗀.
 
 ---
