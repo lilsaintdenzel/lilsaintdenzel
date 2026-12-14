@@ -97,6 +97,7 @@
 
 **𝖢𝗎𝗋𝗋𝖾𝗇𝗍𝗅𝗒 𝖤𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀**
 
+![Rust](https://img.shields.io/badge/RUST-000000?style=flat-square&logo=rust&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LANGGRAPH-285A50?style=flat-square&logo=langgraph&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/HUGGING%20FACE-AA8210?style=flat-square&logo=huggingface&logoColor=white)
