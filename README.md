@@ -79,7 +79,7 @@
 
 ## [𝟢𝟨] 𝖻𝖾𝗒𝗈𝗇𝖽 𝖼𝗈𝖽𝖾
 
-𝖨𝗇𝖽𝖾𝗉𝖾𝗇𝖽𝖾𝗇𝗍 𝗆𝗎𝗌𝗂𝖼 𝗉𝗋𝗈𝖽𝗎𝖼𝖾𝗋, 𝗆𝗎𝗅𝗍𝗂-𝗂𝗇𝗌𝗍𝗋𝗎𝗆𝖾𝗇𝗍𝖺𝗅𝗂𝗌𝗍 𝖺𝗇𝖽 𝖿𝗈𝗎𝗇𝖽𝖾𝗋 𝗈𝖿 **<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Eight28_Records-161616?style=flat-square" alt="Eight28 Records"></a>**.
+𝖨𝗇𝖽𝖾𝗉𝖾𝗇𝖽𝖾𝗇𝗍 𝗆𝗎𝗌𝗂𝖼 𝗉𝗋𝗈𝖽𝗎𝖼𝖾𝗋, 𝗆𝗎𝗅𝗍𝗂-𝗂𝗇𝗌𝗍𝗋𝗎𝗆𝖾𝗇𝗍𝖺𝗅𝗂𝗌𝗍 𝖺𝗇𝖽 𝖿𝗈𝗎𝗇𝖽𝖾𝗋 𝗈𝖿 **<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Eight28_Records-64B5F6?style=flat-square" alt="Eight28 Records"></a>**.
 
 ```text
 [ ARTIST ] LilsaintDenzel
@@ -89,7 +89,7 @@
 
 **𝖠𝗋𝗍𝗂𝗌𝗍:** <a href="https://lilsaintdenzel.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LilsaintDenzel-161616?style=flat-square" alt="LilsaintDenzel"></a>
 
-**𝖫𝖺𝖻𝖾𝗅:** <a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Eight28_Records-161616?style=flat-square" alt="Eight28 Records"></a>
+**𝖫𝖺𝖻𝖾𝗅:** <a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Eight28_Records-64B5F6?style=flat-square" alt="Eight28 Records"></a>
 
 **𝖨𝗇𝗌𝗍𝗋𝗎𝗆𝖾𝗇𝗍𝗌:** 𝖯𝗂𝖺𝗇𝗈 · 𝖤𝗅𝖾𝖼𝗍𝗋𝗂𝖼 𝖦𝗎𝗂𝗍𝖺𝗋 · 𝖠𝖼𝗈𝗎𝗌𝗍𝗂𝖼 𝖦𝗎𝗂𝗍𝖺𝗋 · 𝖡𝖺𝗌𝗌
 
@@ -123,7 +123,7 @@
 ## [𝟢𝟩] 𝖼𝗈𝗇𝗇𝖾𝖼𝗍
 
 <a href="https://pantasynergy.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/PANTASYNERGY-161616?style=flat-square&amp;logoColor=white" alt="Website"></a>
-<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/EIGHT28_RECORDS-000000?style=flat-square&amp;logo=musicbrainz&amp;logoColor=white" alt="Eight28 Records"></a>
+<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/EIGHT28_RECORDS-64B5F6?style=flat-square&amp;logo=musicbrainz&amp;logoColor=white" alt="Eight28 Records"></a>
 <a href="https://ng.linkedin.com/in/progressorish" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
 <a href="https://instagram.com/lilsaintdenzel" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
 <a href="https://www.youtube.com/@lilsaintdenzel" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
@@ -136,7 +136,7 @@
 
 **𝖼𝗈𝖽𝖾 · 𝗌𝗈𝗇𝗂𝖼𝗌 · 𝗌𝖼𝗋𝗂𝗉𝗍𝗎𝗋𝖾 · 𝖽𝖾𝗌𝗂𝗀𝗇**
 
-<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/VIII_XXVIII-161616?style=flat-square" alt="VIII XXVIII"></a>
+<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/VIII_XXVIII-64B5F6?style=flat-square" alt="VIII XXVIII"></a>
 
 𝖠𝗅𝗅 𝖲𝗈𝗇𝗂𝖼𝗌 𝖶𝗈𝗋𝗄𝗂𝗇𝗀 𝖳𝗈𝗀𝖾𝗍𝗁𝖾𝗋.
 
