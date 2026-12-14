@@ -19,12 +19,12 @@
 
 ## [𝟢𝟣] 𝖼𝗎𝗋𝗋𝖾𝗇𝗍𝗅𝗒 𝖻𝗎𝗂𝗅𝖽𝗂𝗇𝗀
 
-- <a href="https://pantasynergy.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Fpantasynergy-24292f?style=flat-square" alt="~/pantasynergy"></a> - 𝖢𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝗍𝖾𝖼𝗁𝗇𝗈𝗅𝗈𝗀𝗒 𝗌𝗍𝗎𝖽𝗂𝗈 𝖾𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀 𝖼𝗈𝖽𝖾, 𝗌𝗈𝗎𝗇𝖽 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
-- <a href="https://preachcode.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Fpreachcode-24292f?style=flat-square" alt="~/preachcode"></a> - 𝖳𝗁𝖾 𝖦𝗈𝗌𝗉𝖾𝗅 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝖲𝖼𝗋𝗂𝗉𝗍𝗎𝗋𝖾 & 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝗍𝖾𝖼𝗁.
-- <a href="https://sacred-syntax.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Fsacred--syntax-24292f?style=flat-square" alt="~/sacred-syntax"></a> - 𝖳𝗁𝖾 𝗉𝗈𝖾𝗍𝗂𝖼 𝖾𝗑𝗉𝗋𝖾𝗌𝗌𝗂𝗈𝗇 𝗈𝖿 𝖻𝗂𝖻𝗅𝗂𝖼𝖺𝗅 𝗍𝗋𝗎𝗍𝗁 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝗆𝖾𝗍𝖺𝗉𝗁𝗈𝗋 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
-- <a href="https://algosechel.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Falgosechel-24292f?style=flat-square" alt="~/algosechel"></a> - 𝖠𝗅𝗀𝗈𝗋𝗂𝗍𝗁𝗆 & 𝖲𝗒𝗌𝗍𝖾𝗆 𝖳𝗁𝗂𝗇𝗄𝗂𝗇𝗀.
-- <a href="https://echadxr.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Fechadxr-24292f?style=flat-square" alt="~/echadxr"></a> - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
-- <a href="https://katallarts.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/~%2Fkatallage-24292f?style=flat-square" alt="~/katallage"></a> - 𝖠𝗋𝗍 𝗉𝗈𝗋𝗍𝖿𝗈𝗅𝗂𝗈 & 𝖼𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝖽𝗂𝗋𝖾𝖼𝗍𝗂𝗈𝗇.
+- <a href="https://pantasynergy.com" target="_blank" rel="noopener noreferrer"><img src="./badges/pantasynergy.svg" alt="~/pantasynergy"></a> - 𝖢𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝗍𝖾𝖼𝗁𝗇𝗈𝗅𝗈𝗀𝗒 𝗌𝗍𝗎𝖽𝗂𝗈 𝖾𝗑𝗉𝗅𝗈𝗋𝗂𝗇𝗀 𝖼𝗈𝖽𝖾, 𝗌𝗈𝗎𝗇𝖽 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
+- <a href="https://preachcode.com" target="_blank" rel="noopener noreferrer"><img src="./badges/preachcode.svg" alt="~/preachcode"></a> - 𝖳𝗁𝖾 𝖦𝗈𝗌𝗉𝖾𝗅 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝖲𝖼𝗋𝗂𝗉𝗍𝗎𝗋𝖾 & 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝗍𝖾𝖼𝗁.
+- <a href="https://sacred-syntax.com" target="_blank" rel="noopener noreferrer"><img src="./badges/sacred-syntax.svg" alt="~/sacred-syntax"></a> - 𝖳𝗁𝖾 𝗉𝗈𝖾𝗍𝗂𝖼 𝖾𝗑𝗉𝗋𝖾𝗌𝗌𝗂𝗈𝗇 𝗈𝖿 𝖻𝗂𝖻𝗅𝗂𝖼𝖺𝗅 𝗍𝗋𝗎𝗍𝗁 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾, 𝗆𝖾𝗍𝖺𝗉𝗁𝗈𝗋 𝖺𝗇𝖽 𝖽𝖾𝗌𝗂𝗀𝗇.
+- <a href="https://algosechel.com" target="_blank" rel="noopener noreferrer"><img src="./badges/algosechel.svg" alt="~/algosechel"></a> - 𝖠𝗅𝗀𝗈𝗋𝗂𝗍𝗁𝗆 & 𝖲𝗒𝗌𝗍𝖾𝗆 𝖳𝗁𝗂𝗇𝗄𝗂𝗇𝗀.
+- <a href="https://echadxr.com" target="_blank" rel="noopener noreferrer"><img src="./badges/echadxr.svg" alt="~/echadxr"></a> - 𝖤𝗑𝗍𝖾𝗇𝖽𝖾𝖽 𝗋𝖾𝖺𝗅𝗂𝗍𝗒 𝖺𝗇𝖽 𝗂𝗆𝗆𝖾𝗋𝗌𝗂𝗏𝖾 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝗌.
+- <a href="https://katallarts.com" target="_blank" rel="noopener noreferrer"><img src="./badges/katallage.svg" alt="~/katallage"></a> - 𝖠𝗋𝗍 𝗉𝗈𝗋𝗍𝖿𝗈𝗅𝗂𝗈 & 𝖼𝗋𝖾𝖺𝗍𝗂𝗏𝖾 𝖽𝗂𝗋𝖾𝖼𝗍𝗂𝗈𝗇.
 - **𝖥𝗅𝗎𝗍𝗍𝖾𝗋 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾** - 𝖬𝖾𝖽𝗂𝖼𝗂𝗇𝖾 𝖺𝗇𝖽 𝗌𝗈𝖿𝗍𝗐𝖺𝗋𝖾 𝖾𝗇𝗀𝗂𝗇𝖾𝖾𝗋𝗂𝗇𝗀.
 
 ---
@@ -79,7 +79,7 @@
 
 ## [𝟢𝟨] 𝖻𝖾𝗒𝗈𝗇𝖽 𝖼𝗈𝖽𝖾
 
-𝖨𝗇𝖽𝖾𝗉𝖾𝗇𝖽𝖾𝗇𝗍 𝗆𝗎𝗌𝗂𝖼 𝗉𝗋𝗈𝖽𝗎𝖼𝖾𝗋, 𝗆𝗎𝗅𝗍𝗂-𝗂𝗇𝗌𝗍𝗋𝗎𝗆𝖾𝗇𝗍𝖺𝗅𝗂𝗌𝗍 𝖺𝗇𝖽 𝖿𝗈𝗎𝗇𝖽𝖾𝗋 𝗈𝖿 **<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer">𝖤𝗂𝗀𝗁𝗍𝟤𝟪 𝖱𝖾𝖼𝗈𝗋𝖽𝗌</a>**.
+𝖨𝗇𝖽𝖾𝗉𝖾𝗇𝖽𝖾𝗇𝗍 𝗆𝗎𝗌𝗂𝖼 𝗉𝗋𝗈𝖽𝗎𝖼𝖾𝗋, 𝗆𝗎𝗅𝗍𝗂-𝗂𝗇𝗌𝗍𝗋𝗎𝗆𝖾𝗇𝗍𝖺𝗅𝗂𝗌𝗍 𝖺𝗇𝖽 𝖿𝗈𝗎𝗇𝖽𝖾𝗋 𝗈𝖿 **<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Eight28_Records-161616?style=flat-square" alt="Eight28 Records"></a>**.
 
 ```text
 [ ARTIST ] LilsaintDenzel
@@ -87,9 +87,9 @@
 [ SONICS ] Instrumental Hip-Hop
 ```
 
-**𝖠𝗋𝗍𝗂𝗌𝗍:** <a href="https://lilsaintdenzel.com" target="_blank" rel="noopener noreferrer">𝖫𝗂𝗅𝗌𝖺𝗂𝗇𝗍𝖣𝖾𝗇𝗓𝖾𝗅</a>
+**𝖠𝗋𝗍𝗂𝗌𝗍:** <a href="https://lilsaintdenzel.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LilsaintDenzel-161616?style=flat-square" alt="LilsaintDenzel"></a>
 
-**𝖫𝖺𝖻𝖾𝗅:** <a href="https://eight28records.com" target="_blank" rel="noopener noreferrer">𝖤𝗂𝗀𝗁𝗍𝟤𝟪 𝖱𝖾𝖼𝗈𝗋𝖽𝗌</a>
+**𝖫𝖺𝖻𝖾𝗅:** <a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Eight28_Records-161616?style=flat-square" alt="Eight28 Records"></a>
 
 **𝖨𝗇𝗌𝗍𝗋𝗎𝗆𝖾𝗇𝗍𝗌:** 𝖯𝗂𝖺𝗇𝗈 · 𝖤𝗅𝖾𝖼𝗍𝗋𝗂𝖼 𝖦𝗎𝗂𝗍𝖺𝗋 · 𝖠𝖼𝗈𝗎𝗌𝗍𝗂𝖼 𝖦𝗎𝗂𝗍𝖺𝗋 · 𝖡𝖺𝗌𝗌
 
@@ -136,7 +136,7 @@
 
 **𝖼𝗈𝖽𝖾 · 𝗌𝗈𝗇𝗂𝖼𝗌 · 𝗌𝖼𝗋𝗂𝗉𝗍𝗎𝗋𝖾 · 𝖽𝖾𝗌𝗂𝗀𝗇**
 
-<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer">𝖵𝖨𝖨𝖨 𝖷𝖷𝖵𝖨𝖨𝖨</a>
+<a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/VIII_XXVIII-161616?style=flat-square" alt="VIII XXVIII"></a>
 
 𝖠𝗅𝗅 𝖲𝗈𝗇𝗂𝖼𝗌 𝖶𝗈𝗋𝗄𝗂𝗇𝗀 𝖳𝗈𝗀𝖾𝗍𝗁𝖾𝗋.
 
