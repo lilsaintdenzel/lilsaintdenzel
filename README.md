@@ -1,9 +1,14 @@
 
-# Hey, I'm Progress Orish
+# 𝙿𝚁𝙾𝙶𝚁𝙴𝚂𝚂 𝙾𝚁𝙸𝚂𝙷
 
-**Software Engineer - Creative Technologist - Music Producer**
+`SOFTWARE ENGINEER / CREATIVE TECHNOLOGIST / MUSIC PRODUCER`
 
-Based in England · From Eastern Nigeria
+```text
+[ LOCATION ] England, United Kingdom
+[ ORIGIN   ] Eastern Nigeria
+[ ALIAS    ] LilsaintDenzel
+[ STATUS   ] Building
+```
 
 Medical doctor by training. Software engineer by profession.
 
@@ -11,18 +16,18 @@ Building at the intersection of engineering, art, sound and Scripture.
 
 ---
 
-## Currently Building
+## [𝟶𝟷] 𝚌𝚞𝚛𝚛𝚎𝚗𝚝𝚕𝚢 𝚋𝚞𝚒𝚕𝚍𝚒𝚗𝚐
 
-- [PantaSynergy](https://pantasynergy.com) - Creative technology studio exploring code, sound and design.
-- [PreachCode](https://preachcode.com) - The poetic expression of biblical truth through code, metaphor and design.
-- [Sacred Syntax](https://sacred-syntax.com) - Scripture, theology and digital storytelling.
-- [Algosechel](https://algosechel.com) - Algorithm & System Thinking.
-- [EchadXR](https://echadxr.com) - Extended reality and immersive experiences.
-- Flutter Medicine - Medicine and software engineering.
+- **[PantaSynergy](https://pantasynergy.com)** - Creative technology studio exploring code, sound and design.
+- **[PreachCode](https://preachcode.com)** - The poetic expression of biblical truth through code, metaphor and design.
+- **[Sacred Syntax](https://sacred-syntax.com)** - Scripture, theology and digital storytelling.
+- **[Algosechel](https://algosechel.com)** - Algorithm & System Thinking.
+- **[EchadXR](https://echadxr.com)** - Extended reality and immersive experiences.
+- **Flutter Medicine** - Medicine and software engineering.
 
 ---
 
-## Engineering Focus
+## [𝟶𝟸] 𝚎𝚗𝚐𝚒𝚗𝚎𝚎𝚛𝚒𝚗𝚐 𝚏𝚘𝚌𝚞𝚜
 
 - Backend Engineering & Distributed Systems
 - Elixir, Phoenix & Functional Programming
@@ -30,7 +35,9 @@ Building at the intersection of engineering, art, sound and Scripture.
 - Database Design & API Engineering
 - Real-time Systems & WebRTC
 
-## Currently Exploring
+---
+
+## [𝟶𝟹] 𝚌𝚞𝚛𝚛𝚎𝚗𝚝𝚕𝚢 𝚎𝚡𝚙𝚕𝚘𝚛𝚒𝚗𝚐
 
 - AI Engineering & Agentic Systems
 - Natural Language Processing & Computer Vision
@@ -41,21 +48,23 @@ Building at the intersection of engineering, art, sound and Scripture.
 
 ---
 
-## Technologies
+## [𝟶𝟺] 𝚝𝚎𝚌𝚑𝚗𝚘𝚕𝚘𝚐𝚒𝚎𝚜
 
-![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white)
-![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Elixir](https://img.shields.io/badge/ELIXIR-161616?style=flat-square&logo=elixir&logoColor=white)
+![Phoenix](https://img.shields.io/badge/PHOENIX-161616?style=flat-square&logo=phoenixframework&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-161616?style=flat-square&logo=javascript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-161616?style=flat-square&logo=postgresql&logoColor=white)
+![Svelte](https://img.shields.io/badge/SVELTE-161616?style=flat-square&logo=svelte&logoColor=white)
+![WebGL](https://img.shields.io/badge/WEBGL-161616?style=flat-square&logo=webgl&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-161616?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-161616?style=flat-square&logo=git&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GRAPHQL-161616?style=flat-square&logo=graphql&logoColor=white)
 
 ---
 
-## Open to Collaboration
+## [𝟶𝟻] 𝚌𝚘𝚕𝚕𝚊𝚋𝚘𝚛𝚊𝚝𝚒𝚘𝚗
+
+`STATUS: OPEN`
 
 - Backend Engineering & AI Systems
 - Functional Programming & Open Source
@@ -66,9 +75,15 @@ Building at the intersection of engineering, art, sound and Scripture.
 
 ---
 
-## Beyond Code
+## [𝟶𝟼] 𝚋𝚎𝚢𝚘𝚗𝚍 𝚌𝚘𝚍𝚎
 
 Independent music producer, multi-instrumentalist and founder of Eight28 Records.
+
+```text
+[ ARTIST ] LilsaintDenzel
+[ LABEL  ] Eight28 Records
+[ SONICS ] Instrumental Hip-Hop
+```
 
 **Artist:** [LilsaintDenzel](https://lilsaintdenzel.com)
 
@@ -79,17 +94,19 @@ Independent music producer, multi-instrumentalist and founder of Eight28 Records
 **BeatTag:** *It's Eight28 - All Sonics Working Together.*
 
 <details>
-<summary><b>Discography</b></summary>
+<summary><code>[ DISCOGRAPHY ]</code></summary>
 
-- Katallage - 2026
-- Concordia Sonorum - 2026
-- Case File: Moshia - 2025
-- EST. 1995 - 2025
-- HeartWare - 2025
-- Dark Clouds Deep Mercy - 2024
-- Imago Dei - 2024
-- Euangelion - 2024
-- Panta Synergy - 2023
+<br>
+
+- `2026` - Katallage
+- `2026` - Concordia Sonorum
+- `2025` - Case File: Moshia
+- `2025` - EST. 1995
+- `2025` - HeartWare
+- `2024` - Dark Clouds Deep Mercy
+- `2024` - Imago Dei
+- `2024` - Euangelion
+- `2023` - Panta Synergy
 
 **Currently developing:** Telemetanoia
 
@@ -99,20 +116,26 @@ Independent music producer, multi-instrumentalist and founder of Eight28 Records
 
 ---
 
-## Connect
+## [𝟶𝟽] 𝚌𝚘𝚗𝚗𝚎𝚌𝚝
 
-[![Website](https://img.shields.io/badge/PantaSynergy-000000?style=flat-square)](https://pantasynergy.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://ng.linkedin.com/in/progressorish)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/lilsaintdenzel)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@lilsaintdenzel)
-[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white)](https://open.spotify.com/artist/0goAqUqnNaKPQYdweb5cXF)
-[![Apple Music](https://img.shields.io/badge/Apple_Music-000000?style=flat-square&logo=applemusic&logoColor=white)](https://music.apple.com/us/artist/lilsaintdenzel/1702264520)
+[![Website](https://img.shields.io/badge/PANTASYNERGY-161616?style=flat-square&logoColor=white)](https://pantasynergy.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-161616?style=flat-square&logoColor=white)](https://ng.linkedin.com/in/progressorish)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-161616?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/lilsaintdenzel)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-161616?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@lilsaintdenzel)
+[![Spotify](https://img.shields.io/badge/SPOTIFY-161616?style=flat-square&logo=spotify&logoColor=white)](https://open.spotify.com/artist/0goAqUqnNaKPQYdweb5cXF)
+[![Apple Music](https://img.shields.io/badge/APPLE_MUSIC-161616?style=flat-square&logo=applemusic&logoColor=white)](https://music.apple.com/us/artist/lilsaintdenzel/1702264520)
 
 ---
 
-**Code · Sonics · Scripture · Design**
+<div align="center">
 
-`VIII XXVIII - All Sonics Working Together.`
+**𝚌𝚘𝚍𝚎 · 𝚜𝚘𝚗𝚒𝚌𝚜 · 𝚜𝚌𝚛𝚒𝚙𝚝𝚞𝚛𝚎 · 𝚍𝚎𝚜𝚒𝚐𝚗**
+
+`[ VIII XXVIII ]`
+
+𝙰𝚕𝚕 𝚂𝚘𝚗𝚒𝚌𝚜 𝚆𝚘𝚛𝚔𝚒𝚗𝚐 𝚃𝚘𝚐𝚎𝚝𝚑𝚎𝚛.
+
+</div>
 
 
 
