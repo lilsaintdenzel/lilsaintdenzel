@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="30" viewBox="0 0 340 30" role="img" aria-label="Status: Building indefinitely">
+<text x="0" y="20" font-family="monospace" font-size="14" fill="#3FB950" xml:space="preserve">[ STATUS   ] Building</text>
+<rect x="190" y="8" width="140" height="15" rx="2" fill="none" stroke="#3FB950"/>
+<rect x="193" y="11" width="30" height="9" fill="#3FB950"><animate attributeName="x" values="193;297;193" dur="2s" repeatCount="indefinite"/></rect>
+</svg>
