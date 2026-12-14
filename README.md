@@ -87,7 +87,7 @@
 [ SONICS ] Instrumental Hip-Hop
 ```
 
-**𝖠𝗋𝗍𝗂𝗌𝗍:** <a href="https://lilsaintdenzel.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LilsaintDenzel-161616?style=flat-square" alt="LilsaintDenzel"></a>
+**𝖠𝗋𝗍𝗂𝗌𝗍:** <a href="https://lilsaintdenzel.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LilsaintDenzel-800020?style=flat-square" alt="LilsaintDenzel"></a>
 
 **𝖫𝖺𝖻𝖾𝗅:** <a href="https://eight28records.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Eight28_Records-64B5F6?style=flat-square" alt="Eight28 Records"></a>
 
