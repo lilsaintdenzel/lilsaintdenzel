@@ -7,8 +7,9 @@
 [ LOCATION ] England, United Kingdom
 [ ORIGIN   ] Eastern Nigeria
 [ ALIAS    ] LilsaintDenzel
-[ STATUS   ] Building
 ```
+
+![Building indefinitely](./building.svg)
 
 Medical doctor by training. Software engineer by profession.
 
